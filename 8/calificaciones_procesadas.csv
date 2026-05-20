@@ -1,0 +1,9 @@
+id_alumno,materia,calificacion,nombre,carrera,estatus
+1,Matemáticas,85.0,Daniel,Ingeniería,Aprobado
+1,Programación,92.0,Daniel,Ingeniería,Aprobado
+2,Anatomía,78.0,Kelpie,Medicina,Aprobado
+3,Derecho Civil,95.0,Yamile,Derecho,Aprobado
+3,Ciencia de datos,88.0,Yamile,Derecho,Aprobado
+4,Matemáticas,70.0,Alejandro,Ingeniería,Aprobado
+5,Biología,60.0,Carlos,Medicina,Reprobado
+5,Inteligencia Artificial,73.0,Carlos,Medicina,Aprobado
